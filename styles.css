@@ -1,0 +1,467 @@
+.lexend-deca-font {
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body{
+    font-family: "Lexend Deca", sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(215deg, #121d35, #1e293b, #340535);
+    color: hsl(0, 0%, 75%);
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+#inicio{
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    margin: 0;
+}
+
+.navPrincipal{
+    min-width: fit-content;
+    overflow: hidden;
+}
+
+.textoFancy{
+    background: linear-gradient(30deg, #c70505, #ff0000, #ff4040);
+    color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 1rem hsla(0, 0%, 100%, 0.33);
+}
+
+.navPrincipal ul{
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+    border-color: hsla(0, 0%, 100%, 0.25);
+    border-style: solid;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-width: 0.01rem;
+    padding: 2rem;
+    backdrop-filter: blur(15px);
+    margin: 0;
+}
+
+ul li{
+    transition: 0.5s;
+}
+
+ul li:hover{
+    filter: brightness(80%);
+    cursor: pointer;
+}
+
+li a{
+    text-decoration: none;
+    color: inherit
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10rem;
+}
+
+main h1{
+    font-size: 3rem;
+    text-align: center;
+}
+
+main h3{
+    font-size: 1.75rem;
+}
+
+main p{
+    font-size: 1.25rem;
+}
+
+.flexCV{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+
+.flexCV a{
+    transition: 0.5s;
+}
+
+.flexCV a:hover{
+    filter: brightness(80%);
+    transform: scale(105%);
+}
+
+#visitaCV{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    color: inherit;
+    background-color: hsla(0, 0%, 50%, 0.15);
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 0.125rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    padding: 0.5rem 1rem 0.5rem 1rem;
+}
+
+
+#sobre_mi{
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5rem;
+}
+
+h2{
+    font-size: 2rem;
+}
+
+#sobre_mi h2{
+    margin-top: 10rem;
+    text-align: center;
+}
+
+.muchoTexto{
+    padding: 2rem;
+    background-color: hsla(0, 0%, 50%, 0.2);
+    border-radius: 1rem;
+    border-style: solid;
+    border-width: 0.1rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    max-width: 40rem;
+}
+
+.muchoTexto p{
+    font-size: 1.25rem;
+    text-align: justify;
+}
+
+#tecnologias{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 5rem;
+}
+
+.contenedorTecnologias{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.tarjetaTecnologia{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsla(0, 0%, 50%, 0.15);
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 0.1rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    padding: 1rem;
+    padding-top: 0;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 1.5rem;
+    gap: 2rem;
+}
+
+.grid i{
+    transition: 0.5s;
+    font-size: 5em;
+}
+
+.grid img{
+    transition: 0.5s;
+    max-width: 5rem;
+}
+
+.grid i, .grid img{
+    background-color: hsla(0, 0%, 100%, 0.25);
+    border-radius: 2rem;
+    padding: 1rem;
+}
+
+.grid img:hover, .grid i:hover{
+    transform: scale(110%);
+    filter: brightness(110%);
+}
+
+#experiencia{
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 5rem;
+}
+
+.gridProyectos{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.tarjetaProyecto{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-color: hsla(0, 0%, 50%, 0.15);
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 0.1rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    padding: 2rem;
+    padding-top: 0;
+    min-width: min-content;
+    max-width: 35rem;
+    gap: 2rem;
+}
+
+.tarjetaProyecto h3{
+    font-size: 2rem;
+}
+
+.tarjetaProyecto p, .tarjetaProyecto h4{
+    font-size: 1.25rem;
+}
+
+.tarjetaProyecto img{
+    border-style: solid;
+    border-radius: 0.33rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    max-width: 500px;
+}
+
+.detallesStack{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.muchoTextoLaSegunda{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.muchoTextoLaSegunda p{
+    text-align: justify;
+}
+
+.muchoTextoLaSegunda i{
+    font-size: 3rem;
+}
+
+.muchoTextoLaSegunda a{
+    transition: 0.5s;
+}
+
+.muchoTextoLaSegunda a:hover{
+    transform: scale(105%);
+}
+
+.iconosStack{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.iconosStack img, .iconosStack i{
+    background-color: hsla(0, 0%, 100%, 0.25);
+    border-radius: 2rem;
+    padding: 1rem;
+}
+
+.iconosStack i{
+    transition: 0.5s;
+    font-size: 4rem;
+}
+
+.iconosStack img{
+    transition: 0.5s;
+    max-width: 4rem;
+}
+
+.iconosStack i:hover, .iconosStack img:hover{
+    transform: scale(110%);
+}
+
+#contacto{
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10rem;
+}
+
+#contacto p{
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+#miEmail{
+    font-size: inherit;
+}
+
+.flexContactos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.flexContactos a{
+    text-align: center;
+}
+
+.flexContactos img{
+    max-width: 2.5rem;
+}
+
+.flexContactos i{
+    font-size: 2.5rem;
+}
+
+.tarjetaEmail{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: hsla(0, 0%, 50%, 0.15);
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 0.125rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    padding: 0.62rem 1rem 0.62rem 1rem;
+}
+
+.tarjetaEmail img, i{
+    transition: 0.5s;
+}
+
+#botonCopiar{
+    background: transparent;
+    color: inherit;
+    border-style: none;
+    cursor: pointer;
+}
+
+.tarjetaEmail a{
+    display: flex;
+    gap: 1rem;
+    color: inherit;
+}
+
+.tarjetaEmail i{
+    font-size: 1.5rem;
+}
+
+.tarjetaEmail img:hover, .tarjetaEmail i:hover{
+    transform: scale(107.5%);
+}
+
+.linkGithub, .linkedIn{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    background-color: hsla(0, 0%, 50%, 0.15);
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 0.125rem;
+    border-color: hsla(0, 0%, 50%, 0.5);
+    text-decoration: none;
+    padding: 0.3rem 1rem 0.3rem 1rem;
+}
+
+.linkGithub i, .linkedIn i{
+    transition: 0.5s;
+}
+
+.linkGithub i:hover, .linkedIn i:hover{
+    transform: scale(105%);
+}
+
+footer{
+    margin: 1rem;
+}
+
+.navFooter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem 0 1rem;
+}
+
+.sectorFinal{
+    display: flex;
+    gap: 3rem;
+}
+
+.sectorFinal a{
+    transition: 0.33s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.sectorFinal a:hover{
+    filter: brightness(80%);
+}
+
+@media(prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+}
+
+@media (max-width: 1200px) {
+
+    .flexCV{
+        flex-direction: column;
+    }
+
+    .gridProyectos{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .contenedorTecnologias{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .flexContactos{
+        flex-direction: column;
+    }
+}
